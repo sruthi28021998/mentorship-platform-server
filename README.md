@@ -15,19 +15,6 @@ Express + Socket.io backend for real-time mentor–student sessions.
 ## Tech Stack
 Node.js · Express · Socket.io · Supabase (Auth + PostgreSQL)
 
-## Screenshots
-
-Click any screenshot to open it in full size.
-
-### Health check
-[![Health](screenshots/health.png)](screenshots/health.png)
-
-### Render deployment
-[![Render](screenshots/render-live.png)](screenshots/render-live.png)
-
-### Database tables
-[![Tables](screenshots/supabase-tables.png)](screenshots/supabase-tables.png)
-
 ### Screenshot links
 - [Health check](screenshots/health.png)
 - [Render deployment](screenshots/render-live.png)
